@@ -4,7 +4,7 @@ An implementation of the CANSimple identifier scheme mainly used by ODrive produ
 
 ## Features
 
-- `defmt-1` enables [`defmt`](https://crates.io/crates/defmt) formatting on
+- `defmt` enables [`defmt`](https://crates.io/crates/defmt) formatting on
   relevant types.
 
 ## Overview
