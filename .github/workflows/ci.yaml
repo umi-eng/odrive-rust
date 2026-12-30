@@ -33,6 +33,18 @@ jobs:
       - name: Run Clippy Lints
         run: cargo clippy --workspace --all-features -- -D warnings
 
+  test:
+    name: Test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: Swatinem/rust-cache@v2
+        if: ${{ github.ref != 'refs/heads/main' }}
+      - name: Report cargo version
+        run: cargo --version
+      - name: Run tests
+        run: cargo test --workspace --all-features
+
   docs:
     name: Docs
     runs-on: ubuntu-latest
