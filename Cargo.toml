@@ -8,4 +8,4 @@ resolver = "3"
 members = ["cansimple", "odrive"]
 
 [workspace.dependencies]
-cansimple = { path = "cansimple", version = "0.1.0" }
+cansimple = { path = "cansimple", version = "0.2.0" }
