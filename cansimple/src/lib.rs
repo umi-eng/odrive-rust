@@ -24,7 +24,7 @@ impl Id {
         }
     }
 
-    /// Create a new ['Id'] from a raw identifier value.
+    /// Create a new [`Id`] from a raw identifier value.
     ///
     /// Masked to 11 bits to ensure the id is valid.
     pub fn from_raw(raw: u16) -> Self {
