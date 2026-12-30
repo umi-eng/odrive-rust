@@ -49,7 +49,7 @@ impl Id {
 
 impl From<embedded_can::StandardId> for Id {
     fn from(value: embedded_can::StandardId) -> Self {
-        Id(value.as_raw())
+        Id::from_raw(value.as_raw())
     }
 }
 
